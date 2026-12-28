@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "postgres-optimizer-mcp"
+version = "1.0.0"
+description = "Zero-dependency offline PostgreSQL Schema, EXPLAIN JSON, Migration Lock & Concurrent Index Optimizer MCP server (pure Python stdlib)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "R7lab" }]
+keywords = ["mcp", "postgresql", "postgres", "sql", "explain", "indexes", "migrations", "zero-downtime", "database", "ci"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Database",
+    "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/R7lab/postgres-optimizer-mcp"
+Repository = "https://github.com/R7lab/postgres-optimizer-mcp"
+Issues = "https://github.com/R7lab/postgres-optimizer-mcp/issues"
+"Pro Incident Runbook" = "https://www.agensi.io/skills/prod-incident-postmortem-log-forensics-slo-runbook-pro"
+"Hosted Remote MCP" = "https://r7ai.xyz/mcp"
+
+[project.scripts]
+postgres-optimizer-mcp = "postgres_optimizer_mcp.server:main"
+
+[tool.setuptools.packages.find]
+include = ["postgres_optimizer_mcp*"]

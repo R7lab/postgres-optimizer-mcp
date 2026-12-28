@@ -1,0 +1,58 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.R7lab/postgres-optimizer-mcp",
+  "title": "Postgres Optimizer MCP (R7lab)",
+  "description": "Zero-dep offline PostgreSQL schema, EXPLAIN JSON, lock gate & index optimizer MCP server.",
+  "version": "1.0.0",
+  "websiteUrl": "https://github.com/R7lab/postgres-optimizer-mcp",
+  "repository": {
+    "url": "https://github.com/R7lab/postgres-optimizer-mcp",
+    "source": "github",
+    "id": "1515526576"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/R7lab/r7lab-mcp-actors/main/assets/r7lab-logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/r7lab/postgres-optimizer-mcp:1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "license": "MIT",
+      "runtimeDependencies": "none (pure Python stdlib >= 3.10)",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "categories": [
+        "postgresql",
+        "postgres",
+        "sql",
+        "database",
+        "explain",
+        "migrations",
+        "performance"
+      ],
+      "tools": [
+        "audit_sql_schema: Static audit for missing FK indexes, SELECT *, unsafe migrations, CONCURRENTLY-in-tx & hygiene",
+        "analyze_explain_plan: Parse EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON) for Seq Scan, disk Sort, 10x+ drift & buffer hit ratio",
+        "generate_concurrent_indexes: Emit ready-to-run CREATE INDEX CONCURRENTLY IF NOT EXISTS & ANALYZE SQL patches",
+        "check_migration_locks: Zero-downtime CI/PR lock-level & expand-contract safety gate for PostgreSQL DDL"
+      ],
+      "relatedProTool": "https://www.agensi.io/skills/prod-incident-postmortem-log-forensics-slo-runbook-pro",
+      "hostedRemoteMcp": "https://r7ai.xyz/mcp"
+    }
+  }
+}

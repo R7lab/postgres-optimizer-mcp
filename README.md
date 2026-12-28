@@ -60,6 +60,7 @@ Endpoints:
 
 ## Related Tools & Hosted Ecosystem
 
+- **Postgres SQL Schema, EXPLAIN Plan & Index Optimizer Pro (`$9`)**: Standalone offline Python CLI bundle for `.sql` schema/migration audits, `EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON)` diagnostics, lock-mode checks, and concurrent index patches — **[postgres-sql-schema-explain-plan-index-optimizer-pro](https://www.agensi.io/skills/postgres-sql-schema-explain-plan-index-optimizer-pro)**.
 - **Production Incident Postmortem & SLO Runbook Pro (`$7`)**: Pair offline Postgres diagnostics with automated incident timelines, log forensics, and SLO burn-rate postmortems — **[prod-incident-postmortem-log-forensics-slo-runbook-pro](https://www.agensi.io/skills/prod-incident-postmortem-log-forensics-slo-runbook-pro)**.
 - **Hosted Remote MCP Hub**: Explore R7lab's live remote Streamable HTTP MCP suite at **[https://r7ai.xyz/mcp](https://r7ai.xyz/mcp)**.
 
